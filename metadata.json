@@ -1,0 +1,11 @@
+{
+  "name": " NutriVision",
+  "description": "Colourful, mobile-first nutrition, fitness, live camera food scanning, global 10,000+ recipe library, and women\u0027s cycle wellness companion.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
